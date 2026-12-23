@@ -1,0 +1,30 @@
+
+[
+  {
+    "id": "lead_01",
+    "company": "FinEdge Analytics",
+    "contact_name": "Rohan Kulkarni",
+    "email": "rohan@finedge.example.com",
+    "budget": "$15,000 - $25,000",
+    "timeline": "6-8 weeks",
+    "message": "We need an AI-powered document extraction pipeline to parse monthly PDF bank statements and invoices into structured JSON and push them to our PostgreSQL database. Accuracy and data privacy are critical. Can we schedule a discovery call this week?"
+  },
+  {
+    "id": "lead_02",
+    "company": "QuickKart Retail",
+    "contact_name": "Sneha Patil",
+    "email": "sneha@quickkart.example.com",
+    "budget": "$5,000 - $8,000",
+    "timeline": "1 month",
+    "message": "Looking to build a modern e-commerce dashboard in React with inventory tracking, low-stock alerts, and sales charts. We already have a REST backend."
+  },
+  {
+    "id": "lead_03",
+    "company": "Stealth Idea",
+    "contact_name": "Amit",
+    "email": "amit@example.com",
+    "budget": "Not sure yet",
+    "timeline": "Flexible",
+    "message": "Hi, I have an idea for an AI app that changes everything. Let me know how much it costs."
+  }
+]
